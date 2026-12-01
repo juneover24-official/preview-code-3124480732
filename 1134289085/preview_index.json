@@ -1,7 +1,7 @@
 {
   "qq_number": "3124480732",
   "group_number": "1134289085",
-  "updated_at": "2026-12-01T16:36:22+00:00",
+  "updated_at": "2026-12-01T23:28:45+00:00",
   "skins": [
     {
       "name": "怡の署名14小琪",
@@ -99,6 +99,12 @@
       "file": "署名小念.bdi",
       "thumb": "署名小念.bdi_py_26_light_thumb.png",
       "full": "署名小念.bdi_py_26_light_thumb.png"
+    },
+    {
+      "name": "小怡の署名16烨烨",
+      "file": "署名16烨烨大.bdi",
+      "thumb": "署名16烨烨大.bdi_py_26_light_thumb.png",
+      "full": "署名16烨烨大.bdi_py_26_light_thumb.png"
     }
   ]
 }
