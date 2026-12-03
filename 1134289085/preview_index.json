@@ -1,7 +1,7 @@
 {
   "qq_number": "3124480732",
   "group_number": "1134289085",
-  "updated_at": "2026-12-03T09:49:32+00:00",
+  "updated_at": "2026-12-03T11:03:17+00:00",
   "skins": [
     {
       "name": "怡の署名14小琪",
@@ -160,6 +160,12 @@
       "file": "署名三笠大.bds",
       "thumb": "署名三笠大.bds_py_26_light_thumb.png",
       "full": "署名三笠大.bds_py_26_light_thumb.png"
+    },
+    {
+      "name": "怡の署名18林林",
+      "file": "署名林林小.bds",
+      "thumb": "署名林林小.bds_py_26_light_thumb.png",
+      "full": "署名林林小.bds_py_26_light_thumb.png"
     }
   ]
 }
